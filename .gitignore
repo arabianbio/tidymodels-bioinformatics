@@ -1,0 +1,29 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+.Renviron
+.Rprofile
+
+# Data, caches and generated outputs
+/data/
+/GDCdata/
+/cache/
+/results/
+/results_*/
+*.rds
+*.RDS
+*.rda
+*.RData
+*.h5
+*.hdf5
+*.hdf
+*.parquet
+*.log
+
+# Notebooks and OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
